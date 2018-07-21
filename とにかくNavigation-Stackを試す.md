@@ -10,4 +10,14 @@
   
 上記サイトでは細かい原理の説明を省いて、とにかく動かすことを目標に書かれています。
 
+Navigation Stackは以下のような構成で動いていることを知って置いてください。
+
+ ![](http://wiki.ros.org/ja/navigation/Tutorials/RobotSetup?action=AttachFile&do=get&target=overview_tf.png)  
+図1 Navigation Stack  
+
+日本語化すると、「図2 Navigation Stack 日本語版」となります。
+
+![](https://raw.githubusercontent.com/TukamotoRyuzo/rostest/assets/file1.png)  
+図2 Navigation Stack 日本語版  
+  
 細かい原理については「実機で動くように設定する」で解説しますが，原理を理解していなくても動きを改善することはできますので，先にパラメータ調整をします。
